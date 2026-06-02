@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poonam & Saubhagya | Engagement Invitation</title>
+    <meta name="description" content="You are cordially invited to the engagement ceremony of Poonam & Saubhagya. Join us under a cosmic peacock galaxy of love.">
+    <!-- Luxury Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- 1. The Entrance Portal (Glassmorphic Cosmic Splitting Doors) -->
+    <div id="intro-portal">
+        <div class="portal-cosmic-bg"></div>
+        
+        <div class="door left-door">
+            <div class="door-grid-vein"></div>
+            <!-- Traditional Corner Swastik Ornaments -->
+            <div class="corner-ornament top-left">卐</div>
+            <div class="corner-ornament bottom-left">卐</div>
+        </div>
+        
+        <div class="door right-door">
+            <div class="door-grid-vein"></div>
+            <!-- Traditional Corner Swastik Ornaments -->
+            <div class="corner-ornament top-right">卐</div>
+            <div class="corner-ornament bottom-right">卐</div>
+        </div>
+
+        <!-- Center Ganesha Hub (Now entirely clickable & glowing) -->
+        <div id="ganesha-hub" role="button" aria-label="Click anywhere on Ganesha to enter portal">
+            <div class="cosmic-portal-ring"></div>
+            <div class="cosmic-portal-ring-outer"></div>
+            
+            <!-- Lord Ganesha Line Art PNG -->
+            <img id="ganesha-img" src="ganesha.png" alt="Lord Ganesha">
+            
+            <div id="feet-trigger-btn">
+                <span class="pulsing-halo"></span>
+                <span class="btn-text">CLICK GANESHA TO ENTER</span>
+                <span class="btn-subtext">प्रवेश करने के लिए स्पर्श करें</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main Peacock Cosmic Galaxy & Aurora Background -->
+    <canvas id="ambient-particles"></canvas>
+    <div class="aurora-sky"></div>
+    <div class="cosmic-nebula-overlay"></div>
+
+    <!-- Floating Audio Control -->
+    <div class="music-toggle" id="music-btn" title="Toggle Music">
+        <div class="music-waves">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <span class="music-text">PLAY MUSIC</span>
+    </div>
+
+    <!-- Header & Theme Toggle -->
+    <header class="main-header hidden-header">
+        <div class="logo">P & S</div>
+        <nav>
+            <a href="#hero">Invitation</a>
+            <a href="#family">Family</a>
+            <a href="#details">Details</a>
+            <a href="#memories">Memories</a>
+            <a href="#guestbook">Wishes</a>
+        </nav>
+        <div class="header-actions">
+            <!-- Color Toggle -->
+            <button id="color-toggle" class="theme-btn" aria-label="Toggle gold/blue color scheme" title="Change Color Scheme">
+                <svg class="palette-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 14.7255 3.09032 17.1962 4.85857 19C5.39447 19.5359 5.25391 20.4764 4.60677 20.8001C3.4754 21.3657 2.37891 21.8001 2.37891 21.8001"></path>
+                    <circle cx="7.5" cy="10.5" r="1" fill="currentColor"></circle>
+                    <circle cx="11.5" cy="7.5" r="1" fill="currentColor"></circle>
+                    <circle cx="16.5" cy="9.5" r="1" fill="currentColor"></circle>
+                    <circle cx="15.5" cy="14.5" r="1" fill="currentColor"></circle>
+                </svg>
+            </button>
+            
+            <!-- Theme Toggle -->
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" width="22" height="22">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" width="22" height="22">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+
+            <!-- Mobile Menu Toggle (Hamburger) -->
+            <button id="menu-toggle" class="theme-btn menu-btn" aria-label="Toggle navigation menu" title="Open Navigation Menu" style="display: none;">
+                <svg class="hamburger-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12" class="line-mid"></line>
+                    <line x1="3" y1="6" x2="21" y2="6" class="line-top"></line>
+                    <line x1="3" y1="18" x2="21" y2="18" class="line-bottom"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content" class="hidden-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="3d-container">
+                <div class="tilt-card" id="invitation-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <span class="card-subtitle">THE ENGAGEMENT OF</span>
+                        <h1 class="card-title">Poonam<br><span class="amp">&amp;</span><br>Saubhagya</h1>
+                        <p class="card-details">Save our Date</p>
+                        <div class="card-divider"></div>
+                        <p class="card-date">11 . 07 . 2026</p>
+                        <p class="card-location">Kanha Shyam Hotel • Prayagraj</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#family" class="scroll-down-indicator">
+                <span>SCROLL DOWN</span>
+                <div class="arrow"></div>
+            </a>
+        </section>
+
+        <!-- Glassmorphic / Marble Family Panels Section -->
+        <section id="family" class="family-section scroll-reveal">
+            <div class="section-title-wrap">
+                <span class="section-subtitle">WITH BLESSINGS FROM</span>
+                <h2 class="section-title">The Families</h2>
+                <p class="section-desc">The pillars of our lives, holding our hands as we step into this beautiful journey together.</p>
+            </div>
+
+            <div class="family-grid">
+                <!-- Bride's Side (Poonam's Family) -->
+                <div class="family-column glass-marble-panel">
+                    <div class="marble-vein"></div>
+                    <h3 class="side-title">Bride's Family</h3>
+                    
+                    <div class="family-member">
+                        <h4 class="gold-engraved">Smt. Meera Singh &amp; Shri. Chandra Bhan Singh</h4>
+                        <span class="relation">Parents of the Bride</span>
+                    </div>
+
+                    <div class="family-member">
+                        <h4 class="gold-engraved">Smt. Sneha Singh &amp; Shri. Rohit Singh</h4>
+                        <span class="relation">Elder Brother &amp; Sister-in-law</span>
+                    </div>
+
+                    <div class="family-member">
+                        <h4 class="gold-engraved">Shri. Hardik Singh</h4>
+                        <span class="relation">Younger Brother</span>
+                    </div>
+
+                    <div class="family-member">
+                        <h4 class="gold-engraved">Ditya Singh</h4>
+                        <span class="relation">Niece</span>
+                    </div>
+
+
+                </div>
+
+                <!-- Groom's Side (Saubhagya's Family) -->
+                <div class="family-column glass-marble-panel">
+                    <div class="marble-vein"></div>
+                    <h3 class="side-title">Groom's Family</h3>
+                    
+                    <div class="family-member">
+                        <h4 class="gold-engraved">Smt. Sunita Singh & Late Shri. Bhupendra Pratap Singh</h4>
+                        <span class="relation">Parents of the Groom</span>
+                    </div>
+
+                    <div class="family-member">
+                        <h4 class="gold-engraved">Smt. Manju Singh &amp; Shri. Monal Singh</h4>
+                        <span class="relation">Elder Brother &amp; Sister-in-law</span>
+                    </div>
+
+                    <div class="family-member">
+                        <h4 class="gold-engraved">Leo Singh</h4>
+                        <span class="relation">Little One</span>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Details Section with Countdown -->
+        <section id="details" class="details-section scroll-reveal">
+            <div class="section-title-wrap">
+                <span class="section-subtitle">THE EVENTS</span>
+                <h2 class="section-title">Date & Venue</h2>
+            </div>
+
+            <!-- Countdown Timer Panel -->
+            <div class="countdown-container glass-marble-panel">
+                <div class="marble-vein"></div>
+                <div class="countdown-title">TIME UNTIL THE CELEBRATION</div>
+                <div class="countdown-grid" id="countdown">
+                    <div class="countdown-box">
+                        <span class="number" id="days">00</span>
+                        <span class="label">Days</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="number" id="hours">00</span>
+                        <span class="label">Hours</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="number" id="minutes">00</span>
+                        <span class="label">Mins</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="number" id="seconds">00</span>
+                        <span class="label">Secs</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Venue details -->
+            <div class="details-grid">
+                <div class="details-card glass-marble-panel hover-grow">
+                    <div class="marble-vein"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Ceremony</h3>
+                    <p>Saturday, July 11, 2026</p>
+                    <p>Celebration: 12 Noon</p>
+                    <p>Lunch: 2 PM</p>
+                    <p class="dress-code">Dress Code: Royal Ethnic / Formal</p>
+                    <p style="margin-top: 15px; font-size: 0.8rem; letter-spacing: 0.5px; color: var(--text-secondary); line-height: 1.5;">Inquiry:<br>+91 9411022171, +91 9004029250, +91 8169849663</p>
+                </div>
+
+                <div class="details-card glass-marble-panel hover-grow">
+                    <div class="marble-vein"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Venue</h3>
+                    <p>Kanha Shyam Hotel</p>
+                    <p>22/1, Strachey Road, Civil Lines, Prayagraj, UP 211001</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Kanha+Shyam+Hotel+Prayagraj+22%2F1+Strachey+Road+Civil+Lines+Prayagraj+Uttar+Pradesh+211001" target="_blank" class="map-link">Get Location Map →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memories Lane Carousel Section -->
+        <section id="memories" class="memories-section scroll-reveal">
+            <div class="section-title-wrap">
+                <span class="section-subtitle">OUR MEMORIES</span>
+                <h2 class="section-title">Memories Lane</h2>
+                <p class="section-desc">A collection of beautiful moments captured in time, tracing our journey from individual stories to our shared future.</p>
+            </div>
+
+            <div class="carousel-container">
+                <button class="carousel-nav-btn prev-btn" id="carousel-prev" aria-label="Previous image">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                
+                <div class="carousel-track-wrapper">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Card 1 -->
+                        <div class="carousel-card memory-polaroid rotate-left">
+                            <img src="bride_beach.jpg" alt="Poonam at Beach">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="carousel-card memory-polaroid rotate-right">
+                            <img src="bride_family.jpg" alt="Bride's Family Photo">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="carousel-card memory-polaroid rotate-left">
+                            <img src="bride_siblings.jpg" alt="Hardik, Rohit & Sneha">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="carousel-card memory-polaroid rotate-right">
+                            <img src="bride_friends_cafe.jpg" alt="Cafe Hangouts">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="carousel-card memory-polaroid rotate-left">
+                            <img src="bride_group_river.jpg" alt="Friends Outing">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="carousel-card memory-polaroid rotate-right">
+                            <img src="couple_car.jpg" alt="Road Trips">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 7 -->
+                        <div class="carousel-card memory-polaroid rotate-left">
+                            <img src="couple_cafe.jpg" alt="Cafe date night">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 8 -->
+                        <div class="carousel-card memory-polaroid rotate-right">
+                            <img src="family_gathering_1.jpg" alt="Indoor wedding function">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 9 -->
+                        <div class="carousel-card memory-polaroid rotate-left">
+                            <img src="family_gathering_2.jpg" alt="Family Gathering">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 10 -->
+                        <div class="carousel-card memory-polaroid rotate-right">
+                            <img src="groom_sister_dog.jpg" alt="Sheru stretching">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 11 -->
+                        <div class="carousel-card memory-polaroid rotate-left">
+                            <img src="groom_family.jpg" alt="Groom's Family Photo">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 12 -->
+                        <div class="carousel-card memory-polaroid rotate-right">
+                            <img src="outdoor_friends.jpg" alt="Outdoors with Sheru">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                        <!-- Card 13 -->
+                        <div class="carousel-card memory-polaroid rotate-left">
+                            <img src="groom_gathering_bw.jpg" alt="Family stage gathering">
+                            <span class="polaroid-caption">P &amp; S</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-nav-btn next-btn" id="carousel-next" aria-label="Next image">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="carousel-dots" id="carousel-dots"></div>
+        </section>
+
+        <!-- Guestbook / Wishes Section -->
+        <section id="guestbook" class="guestbook-section scroll-reveal">
+            <div class="section-title-wrap">
+                <span class="section-subtitle">SEND BLESSINGS</span>
+                <h2 class="section-title">Wishes & Songs</h2>
+                <p class="section-desc">Your blessings are the most valuable gift. Leave a wish or request a song!</p>
+            </div>
+
+            <div class="guestbook-container">
+                <form id="guestbook-form" class="glass-marble-panel">
+                    <div class="marble-vein"></div>
+                    <h3>Bless the Couple</h3>
+                    <div class="input-group">
+                        <input type="text" id="wish-name" required placeholder=" ">
+                        <label for="wish-name">Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="wish-msg" required rows="3" placeholder=" "></textarea>
+                        <label for="wish-msg">Your Blessing / Wish</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="wish-song" placeholder=" ">
+                        <label for="wish-song">Song Request (Optional)</label>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Wishes</button>
+                </form>
+
+                <div class="wishes-board" id="wishes-board"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>With best compliments from the Singh Families</p>
+        <p class="copyright">&copy; 2026 Poonam & Saubhagya's Engagement. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
